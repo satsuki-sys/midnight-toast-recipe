@@ -10,7 +10,7 @@ RECIPE = """Midnight Soy-Honey Butter Toast
 
 One thick slice of white bread. Butter 1 tbsp, honey 1 tsp, soy sauce 1/2 tsp, sesame seeds 1 tsp.
 
-1. Toast the bread deep golden, crisp at the edges, soft in the middle.
+1. Toast the bread in a toaster or a dry pan until deep golden, crisp at the edges, soft in the middle.
 2. While it is still steaming, spread the butter thick so it melts into every pore.
 3. Drizzle the honey, then the soy sauce, until the top shines with a salty-sweet lacquer.
 4. Scatter the sesame seeds and eat it standing over the sink, butter running down your wrist.
